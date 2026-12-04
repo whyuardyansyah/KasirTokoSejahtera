@@ -23,7 +23,7 @@
                             <th>Kategori</th>
                             <th class="num">Harga</th>
                             <th class="num">Stok</th>
-                            <th class="text-right" style="width: 110px;"></th>
+                            <th class="text-right" style="width: 110px;">Aksi</th>
                         </tr>
                     </thead>
                     <tbody id="product-rows">
@@ -67,7 +67,7 @@
             <div class="cart-summary">
                 <div class="summary-row">
                     <span>Total kuantitas</span>
-                    <span id="cart-qty">{{ $summary['total_qty'] }}</span>
+                    <span class="numeric" id="cart-qty">{{ $summary['total_qty'] }}</span>
                 </div>
                 <div class="summary-row total">
                     <span>Total Tagihan</span>

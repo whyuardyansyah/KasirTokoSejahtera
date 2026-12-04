@@ -46,16 +46,14 @@
         <div class="metric">
             <div class="metric-top">
                 <span class="metric-label">Total Omzet</span>
-                <span class="metric-index">01</span>
             </div>
             <div class="metric-value">{{ rupiah($omzet) }}</div>
-            <div class="metric-foot">{{ $startDate }} s/d {{ $endDate }}</div>
+            <div class="metric-foot">Periode {{ $startDate }} s/d {{ $endDate }}</div>
         </div>
 
         <div class="metric">
             <div class="metric-top">
                 <span class="metric-label">Total Modal</span>
-                <span class="metric-index">02</span>
             </div>
             <div class="metric-value">{{ rupiah($modal) }}</div>
             <div class="metric-foot">Harga beli saat transaksi</div>
@@ -64,7 +62,6 @@
         <div class="metric">
             <div class="metric-top">
                 <span class="metric-label">Laba Bersih</span>
-                <span class="metric-index">03</span>
             </div>
             <div class="metric-value {{ $profit < 0 ? 'text-danger' : 'text-success' }}">{{ rupiah($profit) }}</div>
             <div class="metric-foot">Omzet dikurangi modal</div>

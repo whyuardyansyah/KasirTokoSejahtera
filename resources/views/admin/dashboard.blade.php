@@ -18,7 +18,6 @@
         <div class="metric">
             <div class="metric-top">
                 <span class="metric-label">Pendapatan Hari Ini</span>
-                <span class="metric-index">01</span>
             </div>
             <div class="metric-value">{{ rupiah($revenueToday) }}</div>
             <div class="metric-foot">Total omzet transaksi hari berjalan</div>
@@ -27,7 +26,6 @@
         <div class="metric">
             <div class="metric-top">
                 <span class="metric-label">Pendapatan Bulan Ini</span>
-                <span class="metric-index">02</span>
             </div>
             <div class="metric-value">{{ rupiah($revenueMonth) }}</div>
             <div class="metric-foot">Akumulasi {{ now()->format('F Y') }}</div>
@@ -36,7 +34,6 @@
         <div class="metric">
             <div class="metric-top">
                 <span class="metric-label">Transaksi Hari Ini</span>
-                <span class="metric-index">03</span>
             </div>
             <div class="metric-value">{{ number_format($transactionsToday, 0, ',', '.') }}</div>
             <div class="metric-foot">Jumlah struk yang tercatat</div>
@@ -45,9 +42,8 @@
         <div class="metric">
             <div class="metric-top">
                 <span class="metric-label">Laba Bersih Hari Ini</span>
-                <span class="metric-index">04</span>
             </div>
-            <div class="metric-value">{{ rupiah($profitToday) }}</div>
+            <div class="metric-value {{ $profitToday < 0 ? 'text-danger' : '' }}">{{ rupiah($profitToday) }}</div>
             <div class="metric-foot">Harga jual dikurangi harga modal</div>
         </div>
     </div>
